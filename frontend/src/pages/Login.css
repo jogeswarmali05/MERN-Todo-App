@@ -1,0 +1,92 @@
+
+/* ===== LOGIN PAGE ===== */
+
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* ===== LOGIN CARD ===== */
+
+.login-card {
+    width: 100%;
+    max-width: 420px;
+    padding: 40px 35px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== HEADING ===== */
+
+.login-card h2 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 700;
+    color: #252547;
+    margin-bottom: 10px;
+}
+
+.login-card p {
+    text-align: center;
+    color: #777;
+    margin-bottom: 28px;
+}
+
+/* ===== INPUT FIELDS ===== */
+
+.login-card .form-control {
+    padding: 12px 14px;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    font-size: 15px;
+    box-shadow: none;
+}
+
+.login-card .form-control:focus {
+    border-color: #764ba2;
+    box-shadow: 0 0 0 3px rgba(118, 75, 162, 0.12);
+}
+
+/* ===== LOGIN BUTTON ===== */
+
+.login-card button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.login-card button:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+/* ===== REGISTER LINK ===== */
+
+.login-card a {
+    color: #764ba2;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.login-card a:hover {
+    text-decoration: underline;
+}
+
+/* ===== MOBILE ===== */
+
+@media (max-width: 480px) {
+    .login-card {
+        padding: 30px 22px;
+    }
+}
